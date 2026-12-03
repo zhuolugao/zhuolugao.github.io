@@ -6,7 +6,7 @@ The on-the-run premium is one of the most widely studied phenomena in fixed-inco
 
 #### **Award: NFA 2026 Best Paper Award in Asset Pricing**
 
-#### *Presentations at: Aarhus Finance Forum 2026, Armenian Economic Association Conference 2026\*, Bundesbank\*, Copenhagen Business School, FMA Annual Meeting 2026\*, FMA European Conference 2026, Frankfurt School of Finance & Management, NFA Annual Meeting 2026*
+#### *Presentations at: Aarhus Finance Forum 2026, Armenian Economic Association Conference 2026\*, Bundesbank\*, Copenhagen Business School, FMA Annual Meeting 2026\*, FMA European Conference 2026, Frankfurt School of Finance & Management, MFA Annual Meeting 2027<sup>†</sup>, NFA Annual Meeting 2026, SFA Annual Meeting 2026\**
 
 <br/>
 
@@ -43,4 +43,4 @@ We examine yield spreads of government debt issues from countries that have rece
 
 #### *Presentations at: BI Oslo (online)\*, Copenhagen Business School, EFA Annual Meeting 2020 (online)\*, ESADE Business School (online)\**
 
-#### *\* presented by co-authors*
+#### *\* presented by co-authors; <sup>†</sup> scheduled*
