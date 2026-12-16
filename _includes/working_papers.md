@@ -44,3 +44,11 @@ We examine yield spreads of government debt issues from countries that have rece
 #### *Presentations at: BI Oslo (online)\*, Copenhagen Business School, EFA Annual Meeting 2020 (online)\*, ESADE Business School (online)\**
 
 #### *\* presented by co-authors; <sup>†</sup> scheduled*
+
+<br/>
+
+## Work in Progress
+
+**Physical Convenience Yields** (coauthored with Sven Klingler and Chase P. Ross)
+
+We measure the Treasury's borrowing advantage against Federal Home Loan Bank (FHLB) bonds, which have similar credit risk and the same tax treatment, and find that it averages 41 basis points at ten years but has recently turned negative at short maturities, where the FHLBs compete in supplying money-like assets.
